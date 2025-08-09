@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Flow - Effortless Voice to Text</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Add Inter font -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+    <!-- Lucide Icons CDN for SVG icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header & Hero Section -->
+    <header class="relative overflow-hidden bg-gray-950 py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight tracking-tight text-white mb-4">
+                Voice Flow
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                Transcribe your speech to text in real-time, effortlessly. The ultimate tool for productivity, writing, and hands-free typing.
+            </p>
+            <a href="voice_flow.exe" download="voice_flow.exe" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Download for Windows
+                <!-- An arrow-down icon for visual cue -->
+                <i data-lucide="arrow-down" class="inline-block ml-2 w-5 h-5"></i>
+            </a>
+            <p class="text-sm text-gray-500 mt-4">Version 1.0 - Requires Windows 10 or later</p>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-12">Key Features</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Feature 1: Real-Time Transcription -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="mic" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">Real-Time Transcription</h3>
+                    <p class="text-gray-400">
+                        Speak naturally and watch your words appear instantly. Our high-performance engine converts your speech to text with minimal delay, perfect for drafting documents, emails, or notes.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Multi-Language Support -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="globe" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">Multi-Language Support</h3>
+                    <p class="text-gray-400">
+                        Seamlessly switch between English and Hindi with a simple voice command. Your application is a global tool for diverse users.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Custom Voice Commands -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="keyboard" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">Custom Voice Commands</h3>
+                    <p class="text-gray-400">
+                        Create your own voice commands to execute keyboard shortcuts. Say "new paragraph" to hit the Enter key or "save" to save your work instantly.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Smart Text Correction -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">Smart Text Correction</h3>
+                    <p class="text-gray-400">
+                        The app automatically cleans up your transcript by removing filler words like "um" and "uh," handling self-corrections, and eliminating repeated words.
+                    </p>
+                </div>
+
+                <!-- Feature 5: Abbreviations -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="file-text" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">Abbreviation Mapping</h3>
+                    <p class="text-gray-400">
+                        Simply speak a phonetic form like "a s a p," and the app will intelligently correct it to "ASAP," streamlining your workflow.
+                    </p>
+                </div>
+
+                <!-- Feature 6: No Installation Required -->
+                <div class="bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-700 hover:border-blue-600 transition duration-300">
+                    <div class="bg-blue-600 text-white rounded-full p-4 w-16 h-16 flex items-center justify-center mb-4">
+                        <i data-lucide="package-minus" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-white mb-2">No Installation Required</h3>
+                    <p class="text-gray-400">
+                        The app is a single, portable `.exe` file. No need for complex installations or a Python environment—just download and run.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 md:py-24 bg-gray-950">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-12">How It Works</h2>
+            <div class="space-y-12 max-w-4xl mx-auto">
+                
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold flex-shrink-0">1</div>
+                    <div class="flex-1 text-center md:text-left">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Download and Run</h3>
+                        <p class="text-gray-400">
+                            Click the download button to get the `voice_flow.exe` file. Double-click the file to start the application.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold flex-shrink-0">2</div>
+                    <div class="flex-1 text-center md:text-left">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Toggle with F4</h3>
+                        <p class="text-gray-400">
+                            Press the **F4** key on your keyboard to start transcribing. The app will begin converting your speech to text. Press **F4** again to pause it.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold flex-shrink-0">3</div>
+                    <div class="flex-1 text-center md:text-left">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Switch Languages</h3>
+                        <p class="text-gray-400">
+                            To switch to Hindi, simply say "switch to Hindi". To switch back to English, say "switch to English".
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex flex-col md:flex-row items-center md:items-start space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold flex-shrink-0">4</div>
+                    <div class="flex-1 text-center md:text-left">
+                        <h3 class="text-2xl font-semibold text-white mb-2">Customize Your Experience</h3>
+                        <p class="text-gray-400">
+                            Edit the `abbreviations.txt`, `filler_words.txt`, and `voice_commands.txt` files that are automatically generated to personalize the app to your needs.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-16 md:py-24 text-center">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Start Typing with Your Voice?</h2>
+            <p class="text-lg md:text-xl text-gray-400 mb-8">
+                Download Voice Flow now and experience a new level of productivity.
+            </p>
+            <a href="voice_flow.exe" download="voice_flow.exe" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Download Voice Flow
+                <!-- An arrow-down icon for visual cue -->
+                <i data-lucide="arrow-down" class="inline-block ml-2 w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 py-8">
+        <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+            &copy; 2025 Voice Flow. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
